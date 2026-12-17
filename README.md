@@ -1,8 +1,16 @@
 # Hi, I'm Abdelrahman 👋
 
-I'm a software engineer and engineering student specializing in Data Science, with a focus on backend development and building useful, reliable applications.
+I'm an engineering student and software engineer focused on backend development and building complete digital products. I enjoy working across the parts that make an application feel connected: the mobile or web experience, the APIs behind it, the data it depends on, and the cloud services that keep it available.
 
-I work with **Node.js, Express, Firebase, and databases**, and also build mobile apps and explore machine learning. I enjoy taking an idea from a working feature to a dependable product.
+My backend work centers on **Node.js and Express**, with **Firebase, MySQL, and Microsoft SQL Server** for cloud and data needs. I like turning product requirements into clear API boundaries, organizing data so it stays useful as an application grows, and building services that are straightforward to maintain and extend.
+
+I also build for **Android and the web**, and I’m interested in making AI a useful part of the product rather than a disconnected demo. With **Python and PyTorch**, I explore intelligent features that can work alongside an application's existing backend and user experience.
+
+### What I enjoy building
+
+- Backend services and APIs that connect apps, data, and external services
+- Cloud-backed web and mobile products designed to grow with their users
+- AI-enabled features that solve a clear problem inside an application
 
 ## Connect
 
@@ -12,7 +20,7 @@ I work with **Node.js, Express, Firebase, and databases**, and also build mobile
 
 ## Tools & technologies
 
-**Backend & data**  
+**Backend & cloud**  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
@@ -27,11 +35,13 @@ I work with **Node.js, Express, Firebase, and databases**, and also build mobile
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 
-**Mobile, web & machine learning**  
+**Mobile & web**  
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+**AI & machine learning**  
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
