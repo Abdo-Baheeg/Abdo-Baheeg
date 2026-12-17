@@ -15,7 +15,7 @@
   "studying": "Engineering, specializing in Data Science",
   "stack": ["MongoDB", "Express", "React", "Node.js"],
   "superpowers": ["scalable systems", "AI integration", "cloud deployment"],
-  "sideQuests": ["mobile apps", "SEO", "domain integration"]
+  "sideQuests": ["mobile apps", "SEO", "Data Analytics"]
 }
 ```
 
@@ -23,9 +23,9 @@
 
 ```mermaid
 flowchart LR
-    U([👤 Users]) --> F[⚛️ React / 📱 Mobile]
-    F --> A[🚀 Node + Express API]
-    A --> D[(🍃 MongoDB / SQL)]
+    U([👤 Users]) --> F[⚛️ React / Angular / 📱 Mobile]
+    F --> A[🚀 Node + Express API / Spring Boot]
+    A --> D[(🍃 MongoDB / PostgreSQL)]
     A --> AI{{🧠 AI Features}}
     A -.deployed on.-> C[☁️ AWS / GCP]
 ```
@@ -52,7 +52,7 @@ flowchart LR
 <p align="center">
   <a href="https://linkedin.com/in/abdelrahman-m-bahig"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:abdelrahman.m.bahig@gmail.com"><img src="https://img.shields.io/badge/Email-Send_a_request-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://instagram.com/abdo.bahig"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://instagram.com/bahig_jr"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <p align="center"><code>DELETE /bugs → 202 Accepted (still processing...)</code></p>
